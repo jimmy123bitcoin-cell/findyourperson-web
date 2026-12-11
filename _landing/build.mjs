@@ -238,6 +238,7 @@ function render(p) {
           <div class="phone-frame phone-frame--overlap">
             ${screenshotPicture(p.screenshots.hero, 'phone-main-single', 320, 569, false)}
           </div>
+          <p class="shot-caption hero-shot-caption">${esc(SITE.illustrativeCaption)}</p>
         </div>`
     : `        <div class="hero-visual">
           <div class="hero-glow"></div>

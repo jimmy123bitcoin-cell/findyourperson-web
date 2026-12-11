@@ -51,7 +51,7 @@ export const SITE = {
   // and the app (Phase 1 terms).
   offer: {
     title: 'Become one of our first 100 Founding Members',
-    body: (code) => `Create your profile, then enter promo code ${code} when the app asks at the end, or anytime in Settings → Redeem a Promo Code, to receive free Premium through one year after messaging opens, along with exclusive Founding Member benefits.`,
+    body: (code) => `Complete your profile, then enter promo code ${code} when the app offers it, or anytime later in Settings → Redeem a Promo Code, to receive free Premium through one year after messaging opens, along with exclusive Founding Member benefits, while places remain available.`,
     referralNote: 'Have a referral code from a friend? Use theirs instead to receive the same benefits.',
   },
 
@@ -357,7 +357,7 @@ export const PAGES = [
     path: 'gamers',
     promoCode: 'PLAYER2',
     lifestyleImage: {
-      alt: 'Two game controllers resting side by side on a couch in a cozy living room, with a glowing TV and a bowl of popcorn in the background',
+      alt: 'Two game controllers side by side on a knit throw on a cozy couch, with a mug, candles and warm lamplight in a living room',
     },
     screenshots: {
       hero: { alt: 'Illustrative Find Your Person search results for "Gamer", showing gamers in different states who are open to relocating' },
@@ -373,20 +373,21 @@ export const PAGES = [
       ],
     },
     og: {
-      imageAlt: 'Two game controllers on a couch beside the words "Dating for gamers" and the Find Your Person logo',
+      imageAlt: 'Two game controllers on a cozy couch beside the words "Dating for gamers" and the Find Your Person logo',
     },
     metaTitle: 'Dating for Gamers | Find Your Person',
     metaDescription: 'Looking for your Player 2? Search the whole U.S. for someone who loves games as much as you do, and see who is willing to relocate.',
     headline: 'Looking for your Player 2?',
-    subhead: "Most dating apps only show you who's nearby. Find Your Person lets you search the whole U.S. for someone who loves games as much as you do, and who shares your values and goals.",
+    subhead: "Gamers already know great connections can start online, with people in other cities and states. Find Your Person lets you search the whole U.S. for someone who loves games as much as you do, and who shares your values and goals.",
     about: {
       heading: 'Find someone who shares your love of games',
       paragraphs: [
-        "Gaming is a big part of how you unwind, connect with friends, and spend your weekends. On most dating apps it's either a dealbreaker or a one-line hobby nobody asks about, and the few people near you who really get it are hard to find.",
-        'Find Your Person lets you search nationwide for the words people actually write in their profiles, like gamer, co-op, tabletop, or retro, then filter by the values and relationship goals that matter to you, including whether someone would consider relocating for the right relationship.',
+        "Gaming is a big part of how you unwind, connect with friends, and spend your weekends. On traditional dating apps, it's often reduced to a line in your bio, making it difficult to find someone who genuinely shares your enthusiasm.",
+        "You already team up, talk and build friendships with people you've never met in person, often hundreds of miles away. Distance isn't a barrier to connection for you, so it shouldn't limit who you can date either.",
+        'Find Your Person lets you search nationwide for the words people actually write in their profiles, like gamer, co-op, tabletop, or retro, then filter by the values and relationship goals that matter to you. Every profile also shows whether someone would consider relocating for the right relationship.',
       ],
     },
-    point2Body: 'Search nationwide, not just nearby. Your perfect co-op partner might live in another state.',
+    point2Body: 'You already team up with people across the country. Your Player 2 might live in another state too.',
     who: {
       heading: 'For people who love games, and the people who love playing with them',
       items: [
@@ -438,16 +439,16 @@ export const PAGES = [
     },
     metaTitle: 'Dating for Entrepreneurs and Creators | Find Your Person',
     metaDescription: "Your work doesn't fit a 9-to-5, and your dating life doesn't have to either. Search the whole U.S. for someone who understands your ambition and shares your long-term goals.",
-    headline: "Your schedule isn't 9 to 5. Your love life doesn't have to be either.",
-    subhead: "Whether you run a business, work for yourself, or create content for a living, Find Your Person lets you search the whole U.S. for someone who understands your ambition and shares your long-term goals, not just someone who lives nearby.",
+    headline: "Find someone who understands the life you're building.",
+    subhead: "If your work lets you live anywhere, why limit your search to one city? Whether you run a business, work for yourself, or create content for a living, Find Your Person lets you search the whole U.S. for someone who understands your ambition and shares your long-term goals.",
     about: {
-      heading: 'Find someone who understands the life you are building',
+      heading: "Ambition, independence, and a life that doesn't fit a 9-to-5",
       paragraphs: [
         "Building something of your own means early mornings, late nights, and a schedule that rarely looks like anyone else's. The right partner doesn't have to share your career. They just need to understand your ambition, respect your independence, and want a future that fits with yours.",
-        'Find Your Person lets you search nationwide by the words people write in their profiles and by the values and relationship goals that matter to you. If your work gives you flexibility over where you live, you can look well beyond your own city, and every profile shows whether someone would consider relocating for the right relationship.',
+        "Many entrepreneurs, freelancers and creators can work from almost anywhere, yet most dating apps still only show the people closest to them. Find Your Person lets you search nationwide by the words people write in their profiles and by the values and relationship goals that matter to you, so where you live today doesn't decide who you can meet. Every profile also shows whether someone would consider relocating for the right relationship.",
       ],
     },
-    point2Body: "Search nationwide, not just nearby. If your work lets you live anywhere, the person who fits your life might be in another state.",
+    point2Body: "Your work isn't tied to one city, so your search shouldn't be either. Look across the whole U.S. for someone who fits your life and your goals.",
     who: {
       heading: 'For people building something of their own, and the people who get it',
       items: [
@@ -466,7 +467,11 @@ export const PAGES = [
       },
       {
         q: "I'm a content creator. Are my photos shown publicly?",
-        a: 'No. Your public profile shows a stylized AI avatar created from a selfie you upload, and the selfie itself is never shown to other users. Other members see your first name, age and general area, and you can limit your location to your state in Settings. Once messaging opens, you decide what to share in private conversations.',
+        a: 'No. Your public profile shows a stylized AI avatar created from a selfie you upload, and the selfie itself is never shown to other users. Other members see your first name, age and general area, and you can limit your location to your state in Settings.',
+      },
+      {
+        q: 'My work lets me live anywhere. How does Find Your Person help?',
+        a: "Most dating apps only show you people nearby. Find Your Person searches the whole U.S., so you can look for someone who shares your values and goals wherever they live today. Every profile also shows whether someone would consider relocating, which helps you both talk honestly about where a future together might be.",
       },
       {
         q: 'Can I search for other business owners or creators?',

@@ -956,6 +956,8 @@ footer a:hover { color: var(--white); }
 }
 .step-visual:has(.shot-caption) { flex-direction: column; align-items: center; }
 .step-visual .shot-caption { max-width: 260px; margin-left: auto; margin-right: auto; }
+/* Hero: disclaimer under the lifestyle photo, beside the overlapping phone (2026-12-11). */
+.hero-shot-caption { margin: 10px 0 0 236px; text-align: left; }
 
 /* Founding Member offer (shared component; copy lives in _landing/config.mjs). */
 .offer-card {
@@ -1030,6 +1032,7 @@ footer a:hover { color: var(--white); }
   .phone-frame--overlap { width: 150px; left: 12px; bottom: 24px; }
   .hero-visual--lifestyle { padding-bottom: 0; }
   .hero-visual--lifestyle .lifestyle-frame { margin-bottom: 0; }
+  .hero-shot-caption { margin: 34px 0 0; text-align: center; }
 }
 @media (max-width: 480px) {
   .offer-card { padding: 16px 16px 12px; }
