@@ -413,4 +413,69 @@ export const PAGES = [
       },
     ],
   },
+  {
+    path: 'entrepreneurs',
+    promoCode: 'BUILDER',
+    lifestyleImage: {
+      alt: 'A sunlit home office desk at golden hour with a laptop, a notebook, a cup of coffee and a ring light beside the window',
+      focus: '72% 50%', // keep the laptop and coffee in the cropped hero frame, not just the ring light
+    },
+    screenshots: {
+      hero: { alt: 'Illustrative Find Your Person search results for "Self-employed", showing a business owner, a freelance designer and a content creator in different states' },
+      profile: { alt: 'An illustrative profile: Sofia, a self-employed bakery owner in Portland who wants someone with goals of their own' },
+    },
+    searchExamples: {
+      heading: 'Search for someone who fits your life',
+      intro: 'Type the words that matter to you, then narrow it down with categories and filters. A few searches to try:',
+      items: [
+        { text: 'Someone who understands building something of your own', query: 'Self-employed', chips: ['Willing to relocate: Yes'] },
+        { text: 'A fellow creator who can work from anywhere', query: 'Creator', chips: ['Work Traveler'] },
+        { text: 'Someone ambitious who wants a family someday', query: 'Small business', chips: ['Kids Soon'] },
+      ],
+    },
+    og: {
+      imageAlt: 'A sunlit home office desk with a laptop and coffee beside the words "Dating for entrepreneurs" and the Find Your Person logo',
+    },
+    metaTitle: 'Dating for Entrepreneurs and Creators | Find Your Person',
+    metaDescription: "Your work doesn't fit a 9-to-5, and your dating life doesn't have to either. Search the whole U.S. for someone who understands your ambition and shares your long-term goals.",
+    headline: "Your schedule isn't 9 to 5. Your love life doesn't have to be either.",
+    subhead: "Whether you run a business, work for yourself, or create content for a living, Find Your Person lets you search the whole U.S. for someone who understands your ambition and shares your long-term goals, not just someone who lives nearby.",
+    about: {
+      heading: 'Find someone who understands the life you are building',
+      paragraphs: [
+        "Building something of your own means early mornings, late nights, and a schedule that rarely looks like anyone else's. The right partner doesn't have to share your career. They just need to understand your ambition, respect your independence, and want a future that fits with yours.",
+        'Find Your Person lets you search nationwide by the words people write in their profiles and by the values and relationship goals that matter to you. If your work gives you flexibility over where you live, you can look well beyond your own city, and every profile shows whether someone would consider relocating for the right relationship.',
+      ],
+    },
+    point2Body: "Search nationwide, not just nearby. If your work lets you live anywhere, the person who fits your life might be in another state.",
+    who: {
+      heading: 'For people building something of their own, and the people who get it',
+      items: [
+        'Founders, small business owners and solo entrepreneurs',
+        'Freelancers, consultants and self-employed professionals',
+        'Content creators, streamers and anyone with a public-facing career',
+        'People whose work happens outside a traditional 9-to-5',
+        'Singles who admire ambition, whatever they do for a living',
+        'Anyone who cares more about shared goals than sharing the same ZIP code',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Do I have to date another entrepreneur?',
+        a: 'Not at all. Many people simply want someone who understands an unconventional schedule and supports their ambition, whatever that person does for a living. Search for the values, interests and goals that matter to you.',
+      },
+      {
+        q: "I'm a content creator. Are my photos shown publicly?",
+        a: 'No. Your public profile shows a stylized AI avatar created from a selfie you upload, and the selfie itself is never shown to other users. Other members see your first name, age and general area, and you can limit your location to your state in Settings. Once messaging opens, you decide what to share in private conversations.',
+      },
+      {
+        q: 'Can I search for other business owners or creators?',
+        a: 'Yes. Search for the words people use in their profiles, like self-employed, small business, founder or creator, and add filters like Willing to Relocate or the Work Traveler category.',
+      },
+      {
+        q: 'Is Find Your Person only for entrepreneurs?',
+        a: 'No. Find Your Person is open to eligible adults throughout the U.S. Entrepreneurs and creators can search for anyone who shares their values and relationship goals, whatever they do for work.',
+      },
+    ],
+  },
 ];
