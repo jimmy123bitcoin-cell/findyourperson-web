@@ -353,4 +353,64 @@ export const PAGES = [
       },
     ],
   },
+  {
+    path: 'gamers',
+    promoCode: 'PLAYER2',
+    lifestyleImage: {
+      alt: 'Two game controllers resting side by side on a couch in a cozy living room, with a glowing TV and a bowl of popcorn in the background',
+    },
+    screenshots: {
+      hero: { alt: 'Illustrative Find Your Person search results for "Gamer", showing gamers in different states who are open to relocating' },
+      profile: { alt: 'An illustrative profile: Riley, a gamer in Austin who loves cozy co-op nights and board game nights' },
+    },
+    searchExamples: {
+      heading: 'Search for someone who fits your life',
+      intro: 'Type the words that matter to you, then narrow it down with categories and filters. A few searches to try:',
+      items: [
+        { text: 'A fellow gamer who wants a family someday', query: 'Gamer', chips: ['Kids Soon'] },
+        { text: 'Someone into tabletop campaigns and board game nights', query: 'Board games', chips: ['Childfree'] },
+        { text: 'Someone willing to relocate for the right relationship', query: 'Co-op', chips: ['Willing to relocate: Yes'] },
+      ],
+    },
+    og: {
+      imageAlt: 'Two game controllers on a couch beside the words "Dating for gamers" and the Find Your Person logo',
+    },
+    metaTitle: 'Dating for Gamers | Find Your Person',
+    metaDescription: 'Looking for your Player 2? Search the whole U.S. for someone who loves games as much as you do, and see who is willing to relocate.',
+    headline: 'Looking for your Player 2?',
+    subhead: "Most dating apps only show you who's nearby. Find Your Person lets you search the whole U.S. for someone who loves games as much as you do, and who shares your values and goals.",
+    about: {
+      heading: 'Find someone who shares your love of games',
+      paragraphs: [
+        "Gaming is a big part of how you unwind, connect with friends, and spend your weekends. On most dating apps it's either a dealbreaker or a one-line hobby nobody asks about, and the few people near you who really get it are hard to find.",
+        'Find Your Person lets you search nationwide for the words people actually write in their profiles, like gamer, co-op, tabletop, or retro, then filter by the values and relationship goals that matter to you, including whether someone would consider relocating for the right relationship.',
+      ],
+    },
+    point2Body: 'Search nationwide, not just nearby. Your perfect co-op partner might live in another state.',
+    who: {
+      heading: 'For people who love games, and the people who love playing with them',
+      items: [
+        'Console, PC, and handheld gamers of every kind',
+        'Tabletop, board game, and role-playing fans',
+        'Casual and cozy gamers as much as competitive ones',
+        'Singles who want a partner to share game nights with',
+        'People comfortable exploring long-distance relationships',
+        'Anyone who cares more about compatibility than sharing the same ZIP code',
+      ],
+    },
+    faqs: [
+      {
+        q: 'Can I search for other gamers?',
+        a: "Yes. Search for the words people use in their profiles, like gamer, co-op, tabletop, or the kinds of games you love, and Find Your Person shows people across the U.S. who wrote them.",
+      },
+      {
+        q: 'Do I have to be a hardcore gamer?',
+        a: "Not at all. Whether you play a little every night or just love a good board game night, write about it in your profile in your own words so the right person can find you.",
+      },
+      {
+        q: 'Is Find Your Person only for gamers?',
+        a: 'No. Find Your Person is open to eligible adults throughout the U.S. Gamers can search for anyone who shares their values and relationship goals, whether they play games or not.',
+      },
+    ],
+  },
 ];
