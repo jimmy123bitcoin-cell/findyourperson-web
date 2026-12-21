@@ -83,6 +83,13 @@ is the deploy.
 - `npm run growth -- web` (my-person): visits, App Store / Google Play clicks
   and code copies per page, plus redemptions, completed profiles and new
   Founding Members per public or campaign code. Test accounts are excluded.
+  Since 2026-12-21 it also shows where visits came from (a fixed referral
+  bucket: none, internal, facebook, instagram, google, bing,
+  doesmypersonexist, other) and visits per `?src=` tag, e.g.
+  `findyourperson.app/homesteaders?src=fbg-homestead-1203` (lowercase letters,
+  digits, hyphens, max 40). `analytics.js` reduces the referrer to the bucket
+  in the browser; the referring address is never sent. Test:
+  `node _landing/test-analytics.mjs`.
 - App Store Connect → App Analytics → Campaigns (`ct`), and Play Console
   acquisition reports (`utm_campaign`): store-side views and installs. These
   do not identify individual completed profiles; the promo code does.
